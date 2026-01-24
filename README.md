@@ -97,6 +97,7 @@ The analysis focuses on answering key business questions related to:
 
 ![Dashboard Preview](<img width="1292" height="727" alt="Dashboard-1" src="https://github.com/user-attachments/assets/8cba271c-12a0-47e1-ae39-14a73c6718d0" />
 )
+<img width="1292" height="727" alt="Dashboard-1" src="https://github.com/user-attachments/assets/e3b0d790-21ad-4723-8eb8-c0fb962d7d1b" />
 
 ---
 
