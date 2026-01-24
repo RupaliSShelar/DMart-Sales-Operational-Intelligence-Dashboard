@@ -99,6 +99,10 @@ The analysis focuses on answering key business questions related to:
 )
 <img width="1292" height="727" alt="Dashboard-1" src="https://github.com/user-attachments/assets/e3b0d790-21ad-4723-8eb8-c0fb962d7d1b" />
 
+<img width="1282" height="705" alt="Dashboard-2" src="https://github.com/user-attachments/assets/5ded3586-c5e2-41fd-9fcb-419b166a65f5" />
+
+<img width="1282" height="717" alt="Dashboard-3" src="https://github.com/user-attachments/assets/3c700d7a-9837-4a73-ba47-5893483e3979" />
+
 ---
 
 ## 🚀 How to Use
