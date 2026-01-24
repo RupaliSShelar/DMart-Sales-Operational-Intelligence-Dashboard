@@ -95,7 +95,8 @@ The analysis focuses on answering key business questions related to:
 
 ## 📸 Dashboard Preview
 
-![Dashboard Preview](dashboard_preview.png)
+![Dashboard Preview](<img width="1292" height="727" alt="Dashboard-1" src="https://github.com/user-attachments/assets/8cba271c-12a0-47e1-ae39-14a73c6718d0" />
+)
 
 ---
 
